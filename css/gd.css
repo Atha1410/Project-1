@@ -1,0 +1,27 @@
+.inner-img {
+  transition: 0.3s;
+}
+.img-wrapper {  
+  
+  overflow: hidden; 
+}
+.inner-img:hover {
+  transform: scale(1.1);
+}
+.iimg{
+	height:100%;
+	width:100%;
+	margin-bottom:60px;
+	padding-bottom:50px;
+}
+.development {
+    font-family: math;
+    font-size: 35px;
+    text-transform: uppercase;
+    text-align: center;
+}
+.web {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 20px;
+	margin-bottom:25px;
+}
